@@ -27,3 +27,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run shellcheck
         run: shellcheck install.sh
+
+  pulse-hive:
+    name: Validate Pulse Hive integration
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate pinned profiles
+        run: python3 integrations/pulse-hive/validate.py

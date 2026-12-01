@@ -7,6 +7,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Added
+- A pinned, passive `integrations/pulse-hive` profile set for evidence-backed
+  High/Critical triage, with supply-chain digest validation in CI.
 - `LICENSE` (MIT).
 - `AGENTS.md` machine-readable agent index with phase, ATT&CK tactic, and risk tags.
 - `CONTRIBUTING.md` and `templates/AGENT_TEMPLATE.md` for new-agent submissions.

@@ -35,6 +35,11 @@ any agent-capable LLM client.
 No frameworks. No dependencies. Just disciplined prompts that turn a generic
 LLM into a specialist, with strict scope enforcement built in.
 
+For a pinned, passive-only High/Critical orchestration profile, see the
+[`Pulse Hive integration`](integrations/pulse-hive/README.md). It treats the
+catalog as reviewed provenance and validates all runtime profile digests before
+use.
+
 > **These are prompts, not scanners.** They make an LLM act like a
 > specialist; they do not bring their own tooling. You still drive the
 > engagement.
@@ -191,6 +196,7 @@ copies agents to the correct directory for each, and renames files
 appropriately (e.g. `.chatmode.md` for Copilot). Use `--dry-run` to
 preview, `--uninstall` to remove.
 
+<a id="claude-code-manual"></a>
 <details>
 <summary><b>Claude Code</b> - manual install</summary>
 
@@ -214,6 +220,7 @@ mkdir -p .claude/agents && cp /path/to/Bug-Bounty-Agents/*.md .claude/agents/
 
 </details>
 
+<a id="github-copilot-chat-vs-code-manual"></a>
 <details>
 <summary><b>GitHub Copilot Chat</b> (VS Code) - manual install</summary>
 
@@ -237,6 +244,7 @@ Reload VS Code, then select the mode from the Copilot Chat dropdown.
 
 </details>
 
+<a id="cursor-manual"></a>
 <details>
 <summary><b>Cursor</b> - manual install</summary>
 
@@ -252,6 +260,7 @@ Each file becomes a selectable rule in Cursor's chat panel.
 
 </details>
 
+<a id="chatgpt--gemini--generic"></a>
 <details>
 <summary><b>ChatGPT / Gemini / Generic</b> - copy-paste</summary>
 

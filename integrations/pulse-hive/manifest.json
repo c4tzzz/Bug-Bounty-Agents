@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "name": "pulse-hive-high-critical",
+  "mode": "passive-read-only",
+  "allowed_severities": [
+    "critical",
+    "high"
+  ],
+  "source_repository": "https://github.com/matty69v/Bug-Bounty-Agents",
+  "source_commit": "5f8b8301b1bfbbe3aece4f38337cef69d52af0dc",
+  "source_agents": [
+    {
+      "name": "engagement-planner",
+      "file": "engagement-planner.md",
+      "risk": "safe",
+      "sha256": "139c336ea2d2b201dcc19c29f37091da421ab209954dd8929a0c42cd8c35b5ab"
+    },
+    {
+      "name": "threat-modeler",
+      "file": "threat-modeler.md",
+      "risk": "safe",
+      "sha256": "b202ff864466bd27ec8ec158460050dcf0b7644baabf111e5928d331afe0f1f8"
+    },
+    {
+      "name": "web-hunter",
+      "file": "web-hunter.md",
+      "risk": "active",
+      "sha256": "2e611a70cf1b00af60b519c94d0f1eef12df9f7e6a2286d8cd266801488c2c1c"
+    },
+    {
+      "name": "api-security",
+      "file": "api-security.md",
+      "risk": "active",
+      "sha256": "49f68ebd12885945d6fc035ec96918f6cb07cf91547d63415756d2a2b5ca2f81"
+    },
+    {
+      "name": "graphql-hunter",
+      "file": "graphql-hunter.md",
+      "risk": "active",
+      "sha256": "108fb9a7c8e0afb7f6d7f63281e079b419c05c195048555b2ac4e89373e4dae8"
+    },
+    {
+      "name": "bizlogic-hunter",
+      "file": "bizlogic-hunter.md",
+      "risk": "active",
+      "sha256": "df25ce56d85c06afa43695a4390d5da7913aac2d7484d49376fc85aad61ea6fa"
+    },
+    {
+      "name": "ssrf-hunter",
+      "file": "ssrf-hunter.md",
+      "risk": "active",
+      "sha256": "34c4cb0947a0b9313f37e7e02b069945d4d132778767edd0e9e5666cc16bef25"
+    },
+    {
+      "name": "attack-planner",
+      "file": "attack-planner.md",
+      "risk": "safe",
+      "sha256": "5c160a5bfe7eee3608df9e803f6dedecd05efd9d7663b0e5e64ca78685745759"
+    },
+    {
+      "name": "exploit-chainer",
+      "file": "exploit-chainer.md",
+      "risk": "active",
+      "sha256": "88eac0e62ad598381a0200908e0c6104a66ff8e8f019729cea3805e62e999d6e"
+    },
+    {
+      "name": "poc-validator",
+      "file": "poc-validator.md",
+      "risk": "active",
+      "sha256": "86798e832fe723373d8134b7ac19266173ef4db5c24b4b5f5eb7a62401fc90dc"
+    },
+    {
+      "name": "report-generator",
+      "file": "report-generator.md",
+      "risk": "safe",
+      "sha256": "67ef5fd687e4788e6c558dc4e4ad4c4c10209cb1556383a5185552f92b8d4cbf"
+    }
+  ],
+  "profiles": {
+    "mapper": {
+      "file": "profiles/mapper.md",
+      "sha256": "d09e35683bb83460d4392286ba9d101794ad998003284d2f4148d3f8fd2bb5e3",
+      "source_agents": [
+        "engagement-planner",
+        "threat-modeler"
+      ]
+    },
+    "analyst": {
+      "file": "profiles/analyst.md",
+      "sha256": "f4169bb88afc955714e77cb26af620db2bcb42254cf09e89aaec37b6c95e6cd2",
+      "source_agents": [
+        "web-hunter",
+        "api-security",
+        "graphql-hunter",
+        "bizlogic-hunter",
+        "ssrf-hunter"
+      ]
+    },
+    "hunter": {
+      "file": "profiles/hunter.md",
+      "sha256": "5a445912bc4446a23a61f25580c97fa2d1432e80941525070ce8cc5b2c5df5c2",
+      "source_agents": [
+        "threat-modeler",
+        "bizlogic-hunter",
+        "attack-planner",
+        "exploit-chainer"
+      ]
+    },
+    "validator": {
+      "file": "profiles/validator.md",
+      "sha256": "d383272ed506e20a06badf385da4b5316551646185721f184a4120399eed750e",
+      "source_agents": [
+        "poc-validator",
+        "threat-modeler"
+      ]
+    },
+    "reporter": {
+      "file": "profiles/reporter.md",
+      "sha256": "fb3cf252f7174ed1d27bc8bc40e5646222cdb18be2323e545c882137e181f266",
+      "source_agents": [
+        "report-generator"
+      ]
+    }
+  }
+}
